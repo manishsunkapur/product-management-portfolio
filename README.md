@@ -2,33 +2,41 @@
 
 Independent product work samples focused on customer problems, clear decisions, and measurable outcomes.
 
-## Projects
+## Existing domain work sample
 
 | Project | Focus and deliverables |
 |---|---|
-| <img src="projects/amtech-apb-scheduling/assets/apb-scheduling-icon.svg" width="48" alt="Factory and schedule icon"> | **[Amtech APB · Downtime Recovery](projects/amtech-apb-scheduling/README.md)**<br>Explore how a packaging-plant scheduler could assess a downtime-driven schedule change.<br>[Prototype](projects/amtech-apb-scheduling/prototype/index.html) · [PRD / OKRs](projects/amtech-apb-scheduling/docs/05-prd-okrs-and-success-metrics.md) · [Analytics plan](projects/amtech-apb-scheduling/docs/09-analytics-and-iteration.md) · [Full PM artifacts](projects/amtech-apb-scheduling/README.md#product-journey) |
+| **[Amtech APB · Downtime Recovery](projects/amtech-apb-scheduling/README.md)** | Explore how a packaging-plant scheduler could assess a downtime-driven schedule change. [Prototype](projects/amtech-apb-scheduling/prototype/index.html) · [PRD / OKRs](projects/amtech-apb-scheduling/docs/05-prd-okrs-and-success-metrics.md) · [Analytics plan](projects/amtech-apb-scheduling/docs/09-analytics-and-iteration.md) · [Full PM artifacts](projects/amtech-apb-scheduling/README.md#product-journey) |
 
-## Manufacturing ERP/SaaS portfolio by value stream
+This is the manufacturing-domain anchor. Its current prototype covers the scheduling decision point, not the full production-order lifecycle.
 
-| Priority | End-to-end process | Work sample | Status |
+## Transferable B2B ERP SaaS capabilities
+
+The next three planned case studies use one fictional mid-market manufacturing ERP and its Procure-to-Pay workflow. They demonstrate product skills that transfer across ERP vendors and B2B business software.
+
+| Priority | Product capability | Work sample | Status |
 |---|---|---|---|
-| 1 | Plan-to-Produce | [Amtech APB · Downtime Recovery](projects/amtech-apb-scheduling/README.md) | Existing concept |
-| 2 | Procure-to-Pay | [Material Shortage to Supplier Settlement](projects/manufacturing-erp-saas-roadmap.md) | Planned |
-| 3 | Quote-to-Cash | [Configure-to-Order Customer Promise](projects/manufacturing-erp-saas-roadmap.md) | Planned |
+| 1 | Trial onboarding and time to first value | [Self-Serve ERP Onboarding](projects/erp-b2b-saas-product-owner-portfolio.md#1-self-serve-erp-onboarding--trial-to-first-value) | Planned |
+| 2 | Enterprise permissions and auditability | [Purchasing RBAC and Audit Trail](projects/erp-b2b-saas-product-owner-portfolio.md#2-purchasing-admin--rbac-and-audit-trail) | Planned |
+| 3 | Assisted workflow and exception handling | [Purchasing Exception Triage](projects/erp-b2b-saas-product-owner-portfolio.md#3-purchasing-exceptions--explainable-assisted-triage) | Planned |
 
-[Read the research, target-company mapping, and selection rationale.](projects/manufacturing-erp-saas-roadmap.md)
+[Read the portfolio direction, prototypes, product artifacts, and Scrum simulation plan.](projects/erp-b2b-saas-product-owner-portfolio.md)
 
-The two planned concepts are roadmap items, not completed product work. All proposed factory data and outcomes remain illustrative until validated.
+[Earlier manufacturing value-stream and Bangalore vacancy research](projects/manufacturing-erp-saas-roadmap.md)
 
 ## Product approach
 
-**Strategy → discovery → prioritize → define → prototype → deliver → measure.** Each project states its assumptions, user outcome, trade-offs, and evidence status. Results are not claimed without data.
+**Set direction → discover → prioritize → define → prototype → deliver → measure.** The case studies will show product-management judgment and product-owner execution: outcomes and trade-offs alongside epics, user stories, acceptance criteria, delivery decisions, and release plans.
+
+Scrum materials will be labeled as simulations unless based on real team work. Product Owner and Scrum Master responsibilities will be represented distinctly.
 
 ## Portfolio standards
 
-- Lead with the customer problem and product outcome.
-- Show the reasoning behind scope and trade-offs.
-- Link the prototype and project-specific measurement plan.
-- Keep detailed artifacts organized inside each project folder.
+- Lead with the customer problem, target user, and product outcome.
+- Show the reasoning behind scope, prioritization, and trade-offs.
+- Include a clickable prototype that demonstrates the key decision and important states.
+- Show a Jira-style backlog, acceptance criteria, sprint decisions, and release readiness.
+- Separate product facts, assumptions, sample data, and measured results.
+- Do not claim customer impact or delivery results without evidence.
 
 > Amtech work sample is an independent concept using fictional data. It does not represent Amtech product behavior or customer results.
