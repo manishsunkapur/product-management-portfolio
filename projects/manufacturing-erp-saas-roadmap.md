@@ -1,86 +1,97 @@
-# Three Manufacturing ERP and SaaS Work Samples, Chosen from Role Evidence
+# Three Manufacturing ERP Portfolio Projects Across Core Value Streams
 
-This roadmap selects three portfolio projects for manufacturing ERP and SaaS Product Owner roles. One already exists in the portfolio; the other two are planned concepts. All proposed factory data and outcomes are illustrative, not customer research or measured results.
+This portfolio is organized around three end-to-end manufacturing ERP value streams: Plan-to-Produce, Procure-to-Pay, and Quote-to-Cash. The Amtech scheduling case already exists; the other two are planned concepts. All proposed data and outcomes are illustrative until validated.
 
 ## Portfolio thesis
 
-Show product ownership across the manufacturing flow from a feasible plan to controlled shop-floor execution. Use the existing Amtech scheduling work as a focused product-vendor case, then use SAP S/4HANA manufacturing and SAP Digital Manufacturing as the anchor ecosystem for the next two projects. The concepts should show transferable product judgment without claiming hands-on experience with every ERP.
+Show that a Manufacturing Product Owner can understand how commercial demand, material supply, and production execution affect one another. Each project should center on a user decision inside one business process and make the handoffs to adjacent teams visible.
+
+The existing Amtech APB case is a focused production-scheduling work sample. The two planned projects add procurement and customer-order workflows, with SAP S/4HANA as the main ERP reference and comparable product fit across Microsoft Dynamics 365, Oracle, Infor, Epicor, and Acumatica.
 
 ## How I arrived at these three
 
-I used four selection checks:
+I selected the projects using four checks:
 
-1. **Role evidence:** Look for current or recent manufacturing product-owner and application-owner responsibilities, especially in India.
-2. **Real product evidence:** Confirm that the workflow exists in the named company's actual manufacturing product.
-3. **Portfolio coverage:** Pick distinct surfaces across scheduling, production planning, and shop-floor execution/integration.
-4. **Demonstrability:** Choose scenarios that can be prototyped with fictional data and reviewed through a clear user decision and measurable product outcome.
+1. **Process coverage:** Use three recognizable end-to-end value streams rather than three unrelated features.
+2. **Role fit:** Compare the work with current or recent manufacturing product-owner and application-owner responsibilities.
+3. **Product fit:** Verify that the workflow exists in real ERP and manufacturing products.
+4. **Portfolio proof:** Make each concept demonstrable through a user journey, exception, decision, acceptance criteria, and outcome measures.
 
-The strongest direct role signal was Amtech's Bangalore Product Owner II opening, which describes backlog ownership and automated scheduling across labeling and corrugated ERP products. A second role signal was Metso's Application Owner, Production posting for Gurugram, which names SAP S/4HANA Production Planning, embedded PP/DS, Advanced Variant Configuration, and CTO/ETO processes. SAP's product documentation confirms that SAP Digital Manufacturing connects ERP master and transaction data with shop-floor execution and WIP. Together, these signals support a focused portfolio path rather than three unrelated ERP demos.
+The Amtech Bangalore Product Owner II role describes ownership of automated scheduling for labeling and corrugated ERP products. A published Metso Application Owner, Production role in Gurugram describes SAP S/4HANA production planning, embedded PP/DS, and configuration work. Product documentation from SAP and Microsoft describes procurement from requisition through receipt, invoice verification, and payment, and SAP's Quote-to-Cash material covers sales orders, delivery, billing, and invoicing. Manufacturing product configuration also affects BOMs, routings, production availability, and customer promises.
+
+This is why the portfolio now spans production, supplier purchasing, and customer fulfillment. The common theme is manufacturing ERP product ownership; the project-specific product mappings are stated clearly.
 
 ## Selected top three
 
-### 1. Amtech APB · Downtime Recovery
+### 1. Plan-to-Produce · Amtech APB Downtime Recovery
 
 **Status:** Existing portfolio work sample  
-**Target:** Amtech Software and manufacturing SaaS teams working on ERP scheduling or APS.
+**Target fit:** Amtech Software and manufacturing ERP/APS product teams.
 
-A packaging-line disruption forces a planner to assess the changed lineup, delivery risk, setup impact, and constraints before acting. The current concept already includes a clickable prototype, product artifacts, and explicit evidence boundaries.
+A packaging-line disruption forces a planner to assess schedule changes, delivery risk, setup impact, and constraints before acting. The current work sample demonstrates the scheduling decision point inside the broader Plan-to-Produce process.
 
-**Why it stays at number one:** It maps directly to the Amtech Product Owner II role and shows backlog, workflow, and manufacturing scheduling judgment. It is not a claim that Amtech APB has a product gap or that Amtech customers validated this concept.
+**Current scope:** The prototype focuses on understanding and deciding on a downtime-driven schedule change. It should not be described as a full production-order lifecycle yet.
+
+**Strong next extension:** Carry the approved recovery into production order dispatch, material readiness, operator progress, and production confirmation. That would show the handoff from schedule planning to shop-floor outcome.
 
 - [Case study](https://manishsunkapur.github.io/amtech-apb/case-study.html)
 - [Prototype](https://manishsunkapur.github.io/amtech-apb/prototype/)
 - [Project artifacts](https://github.com/manishsunkapur/product-management-portfolio/tree/main/projects/amtech-apb-scheduling)
+- [Amtech Product Owner II role](https://job-boards.greenhouse.io/amtechsoftware/jobs/4381512009)
 
-### 2. Variant-to-Plan · Configure-to-Order Planning
-
-**Status:** Planned  
-**Target:** Metso application/product ownership roles; SAP S/4HANA manufacturing and industrial machinery teams.
-
-**Scenario:** A configure-to-order or engineer-to-order machine order needs a valid product configuration, matching BOM and routing, available material, and a feasible production plan. The user checks a configuration, sees the resulting production constraints, compares a small number of schedule options, and approves a plan.
-
-**MVP:** A guided order-to-plan workflow with configurable options, invalid-combination handling, BOM/routing version visibility, material and work-center constraints, finite-capacity alternatives, and an approval history. Keep the SAP terms as a clearly labeled domain mapping; this is a simulation, not an SAP AVC or PP/DS integration.
-
-**Product evidence to show:** A short discovery brief, configuration rules and failure cases, workflow/state model, prioritized backlog, acceptance criteria, a planning-option comparison, and metric definitions.
-
-**Success measures to propose:** Time to resolve a valid configuration, percentage of orders with a feasible planned date, schedule changes after approval, and master-data exceptions. Establish baselines before claiming improvement.
-
-### 3. Shopfloor Loop · SAP Digital Manufacturing Execution and ERP Reconciliation
+### 2. Procure-to-Pay · Material Shortage to Supplier Settlement
 
 **Status:** Planned  
-**Target:** SAP Digital Manufacturing and adjacent MES/MOM product teams, including Siemens Opcenter and Tulip.
+**Target fit:** SAP S/4HANA Sourcing and Procurement, Microsoft Dynamics 365 Supply Chain Management, Oracle Cloud Procurement, and manufacturing ERP teams at Infor, Epicor, or Acumatica.
 
-**Scenario:** A released ERP order appears on an operator worklist. The operator starts the job, records material use and good/scrap quantities, and encounters a quality hold or temporary connection loss. The supervisor can see which events are pending, resolve a conflict, and confirm what was posted back to ERP.
+**Scenario:** A component shortage threatens a production order. The material planner raises a purchase requisition; the buyer compares suppliers and obtains approval; a purchase order is sent; the supplier confirms or revises the date; receiving records a partial delivery and inspection; Accounts Payable resolves a quantity or price mismatch before payment.
 
-**MVP:** One end-to-end work order with operator and supervisor views, material and quality checks, event timestamps, a simulated offline queue, duplicate-safe retry, reconciliation, and an audit trail. Use a documented SAP-style message mapping as a reference; do not imply a live SAP connector.
+**MVP:** One component and one production order, with a shortage signal, requisition and approval, supplier selection, PO status, promise-date change, partial receipt, quality hold, invoice match, and exception resolution. Show the impact on the production order's material-ready date.
 
-**Product evidence to show:** The ERP-to-MES event map, operator workflow, exception states, role permissions, acceptance criteria for duplicate/out-of-order/failed events, and a reconciliation dashboard.
+**Product evidence to show:** Buyer and receiver workflows, approval rules, PO and receipt state transitions, an exception backlog, acceptance criteria for partial deliveries and invoice mismatches, and a metric plan.
 
-**Success measures to propose:** Event delivery and reconciliation rates, duplicate prevention, time from operator confirmation to ERP-visible status, and completion of required quality checks. Treat all demo values as simulated.
+**Success measures to propose:** Time from requisition to approved PO, supplier promise adherence, shortage resolution before scheduled start, first-pass invoice match, and overdue exceptions. Define baselines before making improvement claims.
+
+### 3. Quote-to-Cash · Configure-to-Order Customer Promise
+
+**Status:** Planned  
+**Target fit:** SAP CPQ and SAP S/4HANA Sales, Microsoft Dynamics 365 product configuration, and manufacturing ERP products such as Epicor and Acumatica.
+
+**Scenario:** A customer requests a configured industrial machine with a delivery date. Sales selects compatible options; the system derives the variant's BOM and routing, estimates price and margin, checks material and capacity availability, and proposes a feasible promise date. After approval, the accepted quote becomes a sales order that flows to production, shipment, invoice, and payment status.
+
+**MVP:** A guided product configuration and quote workflow with invalid-option handling, price/margin summary, material and capacity checks, two promise-date choices, quote approval, order conversion, and simulated delivery-to-invoice status.
+
+**Product evidence to show:** Configuration rules and edge cases, quote-to-order state model, availability and pricing assumptions, approval acceptance criteria, and the effect of order changes on production planning.
+
+**Success measures to propose:** Quote turnaround, quote-to-order conversion, promise-date accuracy, margin exceptions, and time from shipment to payment. Keep simulated values labeled as demo data.
 
 ## Target-company map
 
-| Target | Best-matched work sample | Evidence basis |
+| Target | Best-matched process | Evidence basis |
 |---|---|---|
-| Amtech Software | 1. Downtime Recovery | Current/recent Bangalore Product Owner II role describes automated scheduling for labeling and corrugated ERP products; APB's public product page describes converting scheduling. |
-| Metso | 2. Variant-to-Plan | Published Gurugram Application Owner, Production role names SAP S/4HANA PP, embedded PP/DS, AVC, and CTO/ETO work. The posting's end date was 15 December 2026, so treat it as role-shape evidence, not a claim that the vacancy remains open. |
-| SAP | 2 and 3 | SAP S/4HANA manufacturing and SAP Digital Manufacturing product and integration documentation. |
-| Siemens / Tulip | 3 | Opcenter and Composable MES product documentation covers execution, quality, traceability, and production workflows. These are product-fit targets, not claims about a specific open Product Owner vacancy. |
+| Amtech Software | Plan-to-Produce | Its Product Owner II posting covers automated scheduling across labeling and corrugated ERP products; APB publicly describes converting scheduling. |
+| Metso | Plan-to-Produce and product configuration | Its published Gurugram Application Owner role describes SAP S/4HANA PP, PP/DS, and Advanced Variant Configuration. The posting end date is 15 December 2026, so use it as role-shape evidence and check current openings separately. |
+| SAP | All three | SAP product documentation spans Digital Manufacturing, Sourcing and Procurement, and Quote-to-Cash. |
+| Microsoft Dynamics 365 | Procure-to-Pay and Quote-to-Cash | Microsoft Learn documents procurement through invoicing/payment and configurable products on sales quotations and orders. |
+| Oracle, Infor, Epicor, Acumatica | Procure-to-Pay and Quote-to-Cash | These manufacturing ERP portfolios connect purchasing, inventory, order management, production, and finance; tailor the product mapping to the specific role before applying. |
 
 ## Build order
 
-1. Keep Amtech APB as the lead project and maintain its current concept-only evidence boundary.
-2. Build Variant-to-Plan as the next case study to show ERP planning and product-configuration decisions.
-3. Build Shopfloor Loop after that to show execution, integrations, and resilient exception handling.
+1. Keep Amtech APB as the lead production case, and clearly label its current scope as scheduling recovery.
+2. Build Procure-to-Pay next, with a supplier delay or invoice mismatch that visibly affects production readiness.
+3. Build Quote-to-Cash after that, showing how configuration, cost, material, and capacity constrain the customer promise.
 
-For each new concept, publish the problem framing, persona, workflow, MVP scope, trade-offs, backlog and acceptance criteria, clickable demo, and measurement plan. Keep a visible distinction between product facts, assumptions, and simulated results.
+Use one fictional industrial manufacturer for the two planned concepts so procurement and customer-order scenarios share products, suppliers, BOMs, and production capacity. Keep the Amtech case packaging-specific because it is the direct product-vendor fit.
+
+For every project, publish the problem framing, personas, process map, MVP scope, trade-offs, backlog and acceptance criteria, clickable demo, and measurement plan. Separate product facts, assumptions, and simulated results.
 
 ## Sources checked on 15 December 2026
 
 - [Amtech Product Owner II role](https://job-boards.greenhouse.io/amtechsoftware/jobs/4381512009)
 - [Amtech APB converting scheduling](https://www.amtechsoftware.com/solutions/manufacturing-execution/converting-scheduling/)
 - [Metso Application Owner, Production role](https://careers.metso.com/job/Application-Owner%2C-Production/161388-en_US/)
-- [SAP Digital Manufacturing](https://www.sap.com/products/scm/digital-manufacturing.html)
+- [SAP S/4HANA procurement overview](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/af9ef57f504840d2b81be8667206d485/287eb65334e6b54ce10000000a174cb4.html)
+- [Microsoft Dynamics 365 procurement and sourcing](https://learn.microsoft.com/dynamics365/supply-chain/procurement/procurement-sourcing-overview)
+- [SAP Quote-to-Cash](https://help.sap.com/docs/portfolio-category/QUOTE-TO-CASH)
+- [Microsoft Dynamics 365 configurable products on sales orders](https://learn.microsoft.com/en-us/dynamics365/supply-chain/pim/tasks/create-sales-order-configurable-product)
 - [SAP Digital Manufacturing integration guide](https://help.sap.com/docs/sap-digital-manufacturing/integration-guide/business-integration-with-sap-s-4hana-or-sap-erp)
-- [Siemens Opcenter Execution Process](https://www.siemens.com/en-gb/products/opcenter/execution/process/)
-- [Tulip Composable MES](https://support.tulip.co/docs/en/composable-mes-overview)
