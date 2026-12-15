@@ -28,7 +28,7 @@ The next three planned case studies use one fictional mid-market manufacturing E
 
 **Set direction → discover → prioritize → define → prototype → deliver → measure.** The case studies will show product-management judgment and product-owner execution: outcomes and trade-offs alongside epics, user stories, acceptance criteria, delivery decisions, and release plans.
 
-Scrum materials will be labeled as simulations unless based on real team work. Product Owner and Scrum Master responsibilities will be represented distinctly.
+Use real, anonymized employment examples to evidence actual software-team delivery experience. Label the new ERP concepts and their sprint artifacts as planned or simulated. Product Owner and Scrum Master responsibilities will be represented distinctly.
 
 ## Portfolio standards
 
