@@ -78,9 +78,26 @@ Each case study should have two clearly labeled views of the same work:
 
 A Product Owner commonly orders the backlog and maximizes product value with the team. A Scrum Master supports Scrum effectiveness and team facilitation. Show how you would partner with that role; do not imply that a PO alone owns every Scrum ceremony or manages engineers.
 
+## Use real employment experience for delivery credibility
+
+Your actual employment examples should be the primary evidence that you can work with a software team. Choose one real initiative and write a short, anonymized delivery case:
+
+- What product or operational problem was being addressed, and what was your role and decision authority?
+- Which functions were involved (for example, business, engineering, QA, design, support, or implementation)?
+- How did you create shared understanding: discovery, process walkthroughs, requirements, backlog refinement, acceptance criteria, or a demo?
+- What made delivery difficult: dependencies, changing scope, an incident, technical constraints, stakeholder disagreement, or release risk?
+- What did you do, what did the team decide, and what was the result? Use measured outcomes only when you can substantiate them.
+- What would you repeat or improve next time?
+
+Be precise about your contribution. A Product Owner creates clarity about outcomes, orders the backlog, makes scope and acceptance decisions within their authority, and works with the team. Engineers estimate and choose implementation; the Scrum Master helps the team use Scrum effectively. If you also had people-management responsibility in a real role, describe that separately and factually.
+
+Remove employer-confidential details, customer identifiers, internal screenshots, and non-public performance data. Use a generic process diagram or reconstructed artifact only when it does not expose restricted information. Label the work as real employment experience and describe any changed or recreated artifact honestly.
+
+For the three new concepts, use the Scrum simulation to show how you would plan software work in an ERP SaaS setting. Keep that separate from the employment case: the concepts are prototypes, and their sprint results are hypothetical.
+
 ## Make Scrum delivery visible
 
-Include a **clearly labeled Scrum simulation** for each project or one shared simulation across the three capabilities. Use a two-week sample sprint cadence and make every artifact visibly hypothetical:
+Include a **clearly labeled Scrum simulation** for each project or one shared simulation across the three capabilities. Use a two-week sample sprint cadence and make every artifact visibly hypothetical. Pair this with an anonymized real employment delivery example so the portfolio shows both demonstrated experience and how you would approach the proposed product concepts:
 
 1. **Product goal and sprint goal:** State the user outcome and the smallest usable slice.
 2. **Ordered backlog:** Show the selected work, deferred requests, dependencies, and why.
