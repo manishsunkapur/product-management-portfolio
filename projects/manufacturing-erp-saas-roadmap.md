@@ -130,6 +130,10 @@ The postings also clarify that a PO usually owns a defined product line, capabil
 
 ## Sources checked on 15 December 2026
 
+- [Amtech Senior Product Owner role](https://job-boards.greenhouse.io/amtechsoftware/jobs/4473687009)
+- [GSK Senior Product Owner (GLAMS), Bengaluru listing](https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Senior-Product-Owner--GLAMS-_449116)
+- [GSK Senior Product Owner — Mendix, Bengaluru job search result](https://jobs.gsk.com/be/en/search-results?from=40&s=1)
+
 - [Amtech Product Owner II role](https://job-boards.greenhouse.io/amtechsoftware/jobs/4381512009)
 - [Amtech APB converting scheduling](https://www.amtechsoftware.com/solutions/manufacturing-execution/converting-scheduling/)
 - [Metso Application Owner, Production role](https://careers.metso.com/job/Application-Owner%2C-Production/161388-en_US/)
