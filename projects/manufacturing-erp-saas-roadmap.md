@@ -37,7 +37,10 @@ A packaging-line disruption forces a planner to assess schedule changes, deliver
 - [Case study](https://manishsunkapur.github.io/amtech-apb/case-study.html)
 - [Prototype](https://manishsunkapur.github.io/amtech-apb/prototype/)
 - [Project artifacts](https://github.com/manishsunkapur/product-management-portfolio/tree/main/projects/amtech-apb-scheduling)
+- [Amtech Senior Product Owner role](https://job-boards.greenhouse.io/amtechsoftware/jobs/4473687009)
 - [Amtech Product Owner II role](https://job-boards.greenhouse.io/amtechsoftware/jobs/4381512009)
+- [GSK Senior Product Owner (GLAMS), Bengaluru listing](https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Senior-Product-Owner--GLAMS-_449116)
+- [GSK Senior Product Owner — Mendix, Bengaluru job search result](https://jobs.gsk.com/be/en/search-results?from=40&s=1)
 
 ### 2. Procure-to-Pay · Material Shortage to Supplier Settlement
 
@@ -52,16 +55,16 @@ A packaging-line disruption forces a planner to assess schedule changes, deliver
 
 **Success measures to propose:** Time from requisition to approved PO, supplier promise adherence, shortage resolution before scheduled start, first-pass invoice match, and overdue exceptions. Define baselines before making improvement claims.
 
-### 3. Quote-to-Cash · Configure-to-Order Customer Promise
+### 3. Quote-to-Cash · Configure-to-Order Packaging Promise
 
 **Status:** Planned  
 **Target fit:** SAP CPQ and SAP S/4HANA Sales, Microsoft Dynamics 365 product configuration, and manufacturing ERP products such as Epicor and Acumatica.
 
-**Scenario:** A customer requests a configured industrial machine with a delivery date. Sales selects compatible options; the system derives the variant's BOM and routing, estimates price and margin, checks material and capacity availability, and proposes a feasible promise date. After approval, the accepted quote becomes a sales order that flows to production, shipment, invoice, and payment status.
+**Scenario:** A customer requests a custom corrugated or printed packaging order with a delivery date. Sales configures board grade, dimensions, print options, and quantity; the order references the approved artwork revision. The system derives the BOM and routing, estimates price and margin, checks material and capacity availability, and proposes a feasible promise date. After approval, the quote becomes a sales order that flows to production, shipment, invoice, and payment status.
 
-**MVP:** A guided product configuration and quote workflow with invalid-option handling, price/margin summary, material and capacity checks, two promise-date choices, quote approval, order conversion, and simulated delivery-to-invoice status.
+**MVP:** A guided packaging configuration and quote workflow with invalid-option handling, artwork-revision readiness, price/margin summary, material and capacity checks, two promise-date choices, quote approval, order conversion, and simulated delivery-to-invoice status.
 
-**Product evidence to show:** Configuration rules and edge cases, quote-to-order state model, availability and pricing assumptions, approval acceptance criteria, and the effect of order changes on production planning.
+**Product evidence to show:** Configuration rules and edge cases, artwork revision control, quote-to-order state model, availability and pricing assumptions, approval acceptance criteria, and the effect of order changes on production planning.
 
 **Success measures to propose:** Quote turnaround, quote-to-order conversion, promise-date accuracy, margin exceptions, and time from shipment to payment. Keep simulated values labeled as demo data.
 
@@ -71,6 +74,7 @@ A packaging-line disruption forces a planner to assess schedule changes, deliver
 |---|---|---|
 | Amtech Software | Plan-to-Produce | Its Product Owner II posting covers automated scheduling across labeling and corrugated ERP products; APB publicly describes converting scheduling. |
 | Metso | Plan-to-Produce and product configuration | Its published Gurugram Application Owner role describes SAP S/4HANA PP, PP/DS, and Advanced Variant Configuration. The posting end date is 15 December 2026, so use it as role-shape evidence and check current openings separately. |
+| GSK | Artwork, packaging, and regulated product lifecycle | A recent Bengaluru Senior Product Owner (GLAMS) listing covers discovery, measurable outcomes, backlog decisions, validation, release readiness, GxP, and operational ownership. Its live application status was not independently confirmed during this check. |
 | SAP | All three | SAP product documentation spans Digital Manufacturing, Sourcing and Procurement, and Quote-to-Cash. |
 | Microsoft Dynamics 365 | Procure-to-Pay and Quote-to-Cash | Microsoft Learn documents procurement through invoicing/payment and configurable products on sales quotations and orders. |
 | Oracle, Infor, Epicor, Acumatica | Procure-to-Pay and Quote-to-Cash | These manufacturing ERP portfolios connect purchasing, inventory, order management, production, and finance; tailor the product mapping to the specific role before applying. |
@@ -84,6 +88,45 @@ A packaging-line disruption forces a planner to assess schedule changes, deliver
 Use one fictional industrial manufacturer for the two planned concepts so procurement and customer-order scenarios share products, suppliers, BOMs, and production capacity. Keep the Amtech case packaging-specific because it is the direct product-vendor fit.
 
 For every project, publish the problem framing, personas, process map, MVP scope, trade-offs, backlog and acceptance criteria, clickable demo, and measurement plan. Separate product facts, assumptions, and simulated results.
+
+## What Bengaluru product-owner vacancies say
+
+I reviewed role descriptions from manufacturing SaaS and a large manufacturer to see what the portfolio needs to prove. These roles do not describe one universal Product Owner job.
+
+### Amtech Software — Senior Product Owner, Bangalore
+
+The employer's posting is directly tied to the labeling ERP product line and coordination across labeling and corrugated products. It expects roadmap work to become epics, user stories, a prioritized backlog, and multi-month sprint plans. It also calls for PI/sprint facilitation, strong product artifacts, acceptance quality, and coordination with engineering, QA, UX, architecture, support, implementation, and sales. Product strategy and market-facing direction are set with in-market leadership; the Senior PO executes and improves delivery within those guardrails.
+
+**Portfolio implication:** Show sound product judgment and crisp delivery artifacts, but be accurate about decision rights. Include an initiative brief, prioritization rationale, process map, well-formed stories and acceptance criteria, a release/enablement plan, and measurable operational outcomes.
+
+### Amtech Software — Product Owner II, Bangalore
+
+The recently indexed PO II description focuses on automated scheduling across labeling and corrugated ERP. It asks the owner to understand manufacturing and scheduling workflows, turn roadmap initiatives into epics and stories, prioritize customer needs and bugs, work with customers and support, coordinate multi-team planning, and validate releases. The employer job search surfaced this role; recheck the application page before applying because its current status was less clear than the Senior PO posting.
+
+**Portfolio implication:** The existing APB downtime-recovery case is the closest evidence. Strengthen it by tracing the decision from a machine interruption through schedule alternatives, material/capacity constraints, delivery impact, planner approval, and production confirmation.
+
+### GSK — Senior Product Owner (GLAMS), Bengaluru
+
+A recent GSK listing for Artwork & Packaging describes outcome ownership across discovery, backlog, validation, testing, release, and operation. It emphasizes evidence-backed continue/adapt/stop decisions; measures for adoption, process outcomes, stability, service effort, and realized value; and early attention to GxP, security, data governance, privacy, validation, and support readiness. The application status could not be confirmed from the accessible employer page, so this is role-shape evidence rather than a confirmed open vacancy.
+
+**Portfolio implication:** The packaging quote-to-cash concept should include an approved artwork revision and a clear hold/release rule, then carry that decision into order conversion and delivery promise. Show validation and operational readiness as product requirements, not afterthoughts.
+
+### A different role family: GSK Senior Product Owner — Mendix MES
+
+GSK also surfaced a Mendix MES PO listing. Its responsibilities require hands-on Mendix application development, SQL, integrations, security, deployment, and regulated-manufacturing controls. That is a technical platform-owner role. A process/product portfolio helps explain the domain, but would not replace the named platform experience.
+
+### Shared hiring signals
+
+Across the closer SaaS and enterprise roles, the portfolio should demonstrate:
+
+- Manufacturing process fluency: scheduling, packaging, material readiness, order promises, and exceptions.
+- Translation from strategy or user evidence into a clear backlog with testable acceptance criteria.
+- Prioritization across customer value, cost, risk, dependencies, operational impact, and scalability.
+- Cross-functional delivery through refinement, planning, testing, acceptance, release, training, and support.
+- Product measurement: adoption, process outcomes, service/stability, and value realization.
+- Enterprise readiness: integrations, data, security, quality, validation, and compliance where the product requires them.
+
+The postings also clarify that a PO usually owns a defined product line, capability, or platform backlog within agreed strategy and governance. The role is not inherently limited to one ERP vendor for an entire career; domain and process depth transfer, while a particular company may expect familiarity with its own product stack.
 
 ## Sources checked on 15 December 2026
 
