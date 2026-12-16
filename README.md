@@ -2,13 +2,14 @@
 
 Independent product work samples focused on customer problems, clear decisions, and measurable outcomes.
 
-## Existing domain work sample
+## Manufacturing domain work samples
 
 | Project | Focus and deliverables |
 |---|---|
 | **[Amtech APB · Downtime Recovery](projects/amtech-apb-scheduling/README.md)** | Explore how a packaging-plant scheduler could assess a downtime-driven schedule change. [Prototype](projects/amtech-apb-scheduling/prototype/index.html) · [PRD / OKRs](projects/amtech-apb-scheduling/docs/05-prd-okrs-and-success-metrics.md) · [Analytics plan](projects/amtech-apb-scheduling/docs/09-analytics-and-iteration.md) · [Full PM artifacts](projects/amtech-apb-scheduling/README.md#product-journey) |
+| **[Material Readiness Control Tower](projects/material-readiness-control-tower/README.md)** | Decide which material constraints threaten production in the next 48 hours. [Single-file prototype](projects/material-readiness-control-tower/index.html) · [Product and Scrum case study](projects/material-readiness-control-tower/README.md) |
 
-This is the manufacturing-domain anchor. Its current prototype covers the scheduling decision point, not the full production-order lifecycle.
+Amtech APB is the manufacturing scheduling anchor; its prototype covers the downtime-driven scheduling decision, not the full production-order lifecycle. Material Readiness adds an inventory, inbound, and work-order visibility concept. Both use fictional scenarios and label outcomes as targets.
 
 ## Transferable B2B ERP SaaS capabilities
 
