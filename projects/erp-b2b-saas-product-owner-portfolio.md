@@ -6,11 +6,11 @@
 
 The portfolio combines product-manager judgment (problem selection, outcomes, trade-offs, roadmap) with product-owner craft (ordered backlog, stories, acceptance, dependencies, release readiness). It uses one fictional mid-market manufacturing ERP so the examples feel like real enterprise software while the skills transfer across ERP vendors.
 
-The three new case studies focus on one workflow family—**Procure-to-Pay**—at three different product moments:
+The three new case studies cover transferable B2B SaaS problems while grounding the portfolio in manufacturing ERP:
 
 1. Help a new customer reach first value without a services-led setup call.
 2. Give enterprise admins safe, auditable control over purchasing.
-3. Reduce the manual effort of resolving purchasing exceptions.
+3. Turn customer demand into a feasible production plan and surface delivery risks early.
 
 The existing Amtech APB work sample remains the manufacturing scheduling/domain anchor. These are independent concepts using synthetic scenarios and data; they do not describe any real vendor's product or claim customer results.
 
@@ -20,7 +20,7 @@ The existing Amtech APB work sample remains the manufacturing scheduling/domain 
 |---|---|---|---|
 | 1 | Self-Serve ERP Onboarding · Trial to First Value | A trial user cannot configure a workspace or complete a meaningful task before the trial ends. | Guided setup, sample company data, progress checklist, and a first approved purchase order. |
 | 2 | Purchasing Admin · Roles and Audit Trail | Enterprise buyers cannot safely separate duties or explain who changed a supplier, approval, or purchase order. | Role-based permissions, approval boundaries, and searchable audit events. |
-| 3 | Purchasing Exceptions · Assisted Triage | Buyers manually review late supplier confirmations, quantity/price mismatches, and invoice exceptions. | Rules-first prioritization with explainable recommendations and human approval. |
+| 3 | Order-to-Production Control Tower · Finite Capacity and Early Risk | A planner cannot reliably tell whether a customer order fits the route, qualified machines, shifts, materials, and due time. | Route-aware machine/shift assignment, actual-versus-plan tracking, explainable delay alerts, and planner-approved recovery options. |
 
 ### 1. Self-Serve ERP Onboarding · Trial to First Value
 
@@ -46,17 +46,21 @@ The existing Amtech APB work sample remains the manufacturing scheduling/domain 
 
 **Acceptance edge cases:** Self-approval, role removal during an approval, deactivated users, inherited access, failed audit writes, timezone display, and access to sensitive supplier banking details.
 
-### 3. Purchasing Exceptions · Explainable Assisted Triage
+### 3. Order-to-Production Control Tower · Finite Capacity and Early Risk
 
-**Outcome to improve:** Help buyers find and resolve the exceptions most likely to disrupt supply or delay payment, without allowing an uncertain recommendation to silently change ERP records.
+**Outcome to improve:** Increase the share of customer orders whose delivery risk is understood before the due time, while reducing avoidable rescheduling churn and quality escapes.
 
-**Prototype:** An exception queue for late supplier confirmations, quantity or price mismatches, overdue receipts, and invoice holds. Show the reason, source data, confidence or rule strength, suggested next step, owner, and a human-confirmed action. Include override, dismiss, and feedback controls.
+**Prototype:** A customer PO for finished goods becomes a production order with an approved routing. The planner sees eligible machines, shift capacity, planned versus actual good output, and process signals. A delivery-risk alert explains its cause and affected operation. A what-if split across qualified machines shows the downstream impact before planner approval.
 
-**MVP trade-off:** Begin with transparent rules and existing ERP data. Add AI assistance only where a measured task benefits from it. Low-confidence cases remain in the manual queue; no recommendation directly edits a purchase order or releases payment.
+**Market fit:** This matches established APS/MES workflows. Siemens describes multi-constraint, order-based scheduling with resource and material constraints; Infor includes machines, qualified labor, tools, predecessor operations, calendars, and shifts; Oracle documents shift capacity, actual production, downtime, exceptions, rescheduling, and process parameters. These vendor capabilities establish the category and workflow patterns; they do not prove market size or results for this concept.
 
-**Metrics to define:** Median time to resolution, exceptions resolved before production need date, recommendation acceptance/override rate, false-priority rate, and buyer time saved. Track data freshness and failed integrations alongside usage.
+**MVP trade-off:** Focus on one plant, one product family, a 48-hour horizon, a few routes, and a small machine group. Use transparent rules and a simulated projected finish. Defer general-purpose optimization, live PLC/IoT integration, machine learning, automated customer commitments, and automatic machine or quality-control actions.
 
-**Acceptance edge cases:** Stale or conflicting supplier data, failed sync, duplicate exceptions, low confidence, user override, missing permissions, and a recommendation that conflicts with an approval policy.
+**Metrics to define:** At-risk customer orders identified before due time, forecast error, schedule adherence, reschedule churn, time to diagnose a constraint, false-alert rate, and age of open quality holds. Define a baseline and guardrails before stating improvement.
+
+**Acceptance edge cases:** Ineligible machine, insufficient shift capacity, non-parallelizable routing step, unconfirmed material ETA, stale shop-floor signal, planned maintenance, tool/changeover constraint, split quantity and lot-traceability mismatch, missing quality limits, and an out-of-spec reading requiring a hold.
+
+**Prototype and artifacts:** [Interactive single-file demo](order-to-production-control-tower/index.html) · [Full case study and Scrum simulation](order-to-production-control-tower/README.md).
 
 ## Show both product management and product ownership
 
@@ -127,10 +131,10 @@ Suggested folders:
 
 - `projects/erp-trial-onboarding/`
 - `projects/erp-purchasing-rbac-audit/`
-- `projects/erp-purchasing-exceptions/`
+- `projects/order-to-production-control-tower/`
 - `projects/shared-scrum-simulation/`
 
-A prototype should be clickable enough to demonstrate the user decision and important states, not a static dashboard collage. The strongest first build is onboarding; then build RBAC/audit; then build exception triage. Reuse one fictional company, supplier, purchase order, user roles, and visual system across all three.
+A prototype should be clickable enough to demonstrate the user decision and important states, not a static dashboard collage. The strongest set is onboarding, purchasing RBAC/audit, and order-to-production control. It covers activation, enterprise governance, and a core manufacturing workflow without making all three projects variations of one procurement queue.
 
 ## Evidence and integrity
 
@@ -138,6 +142,6 @@ Mark synthetic interviews, sample data, scoring, estimates, and sprint outcomes 
 
 ## Why this direction
 
-The Bangalore manufacturing PO role research showed demand for ERP fluency, backlog quality, acceptance criteria, planning, stakeholder coordination, release validation, and measurable operational value. The current portfolio already has a production-scheduling case. These three additions preserve ERP context while demonstrating patterns that carry across cloud business software: activation, permissions/governance, and workflow automation.
+The Bangalore manufacturing PO role research showed demand for ERP fluency, backlog quality, acceptance criteria, planning, stakeholder coordination, release validation, and measurable operational value. The current portfolio already has a production-scheduling case. These additions preserve ERP context while demonstrating patterns that carry across cloud business software: activation, permissions/governance, finite-capacity workflow, and explainable exception handling.
 
 [Prior manufacturing value-stream and vacancy research](manufacturing-erp-saas-roadmap.md)
